@@ -37,3 +37,6 @@ source*.zsync
 /*.contents
 /*.modified_timestamps
 /*.tmp
+/.lock
+/*.installed_tmp_pkgs
+*.swp
