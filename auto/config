@@ -8,5 +8,5 @@ lb config noauto \
 	--binary-images=iso-hybrid \
 	--iso-volume "Debian 13 Rescue Live" \
 	--archive-areas "main contrib non-free non-free-firmware" \
-	--bootappend-live "boot=live components keyboard-layouts=fr keyboard-variant=swiss" \
+	--bootappend-live "boot=live components keyboard-layouts=ch keyboard-variant=fr" \
 	"${@}"
